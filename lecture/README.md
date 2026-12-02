@@ -6,12 +6,13 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/inogit/DXReskill/blob/main/AI/DeepLearningI/multiplication.ipynb)
 
 ## 演習2:MNIST
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/inogit/DXReskill/blob/main/AI/DeepLearningI/perceptronOR.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/inogit/DXReskill/blob/main/lecture/mnist.ipynb)
 
 ## 演習3:手描き文字認識アプリ
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/inogit/DXReskill/blob/main/AI/DeepLearningI/multilayer.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/inogit/DXReskill/blob/main/lecture/mnistApp_keras.ipynb)
 
 
 
 
 
+n
